@@ -1,0 +1,32 @@
+<!-- continents -->
+<script>
+    // const continents = ['Asia', 'Australia', 'Atlantica', 'Africa',
+    //          'North America', 'South America', 'Europe'];
+    // for(let i=0; i<continents.length; i++){
+    //     console.log(continents[i]);
+    // }
+
+    //For In
+    const country = { name: "Philippines", capital: "Manila" };
+    
+    for (let key in country) {
+        console.log(`${key}: ${country[key]}`);
+    }
+</script>
+<script>
+    //For In and For Of
+    let continents = {
+        Asia: ["Philippines", "South Korea", "China", "Japan"],
+        Europe: ["Greece", "France", "Italy", "Spain"],
+        NorthAmerica: ["United States", "Canada", "Mexico", "El Salvador"],
+        Australia: ["Botswana", "Comoros", "Egypt", "Ethiopia"]
+    }
+    for(let continent in continents){
+        console.log(continent + "'s top 4 countries: ");
+        for(let country of continents[continent]){
+            console.log("-" + country);
+
+        }
+    }
+
+</script>

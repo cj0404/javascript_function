@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    
+</body>
+</html>
+
+<script>
+        // const countries =['Philippines', 'Japan', 'Nigeria', 'China', 'Taiwan', 'Thailand', 'Vietnam', 'Malaysia', 'Korea', 'Australia'];
+
+        // console.log(countries[0]);
+        // console.log(countries[9]);
+
+        // const subArray = countries.slice(3, 6);
+        // console.log(subArray);
+
+        const countries2d =[
+            ['Philippines', 'Japan', 'Nigeria', 'China', 'Taiwan'],
+            ['Thailand', 'Vietnam', 'Malaysia', 'Korea', 'Australia']
+        ];
+        for(let i = 0; i < countries2d.length; i++){
+            for(let j = 0; j < countries2d[i].length; j++){
+                console.log(countries2d[i][j]);
+            }
+        }
+
+        let numbers = [2, 4, 6, 8, 10];
+        numbers[0] = 100;
+        numbers[numbers.length-1] = 500;
+        console.log(numbers);
+
+        for(let i = 0; i < numbers.length; i++){
+            numbers[i] = numbers[i] * numbers[i];
+        }
+        console.log(numbers);
+
+        let animals = ['dog', 'cat', 'fish', 'octupos'];
+
+        animals.splice[2, 0, "fox"];
+        animals.splice(animals.length-1, 1);
+        
+        const subArray2 = animals.slice(2, 4);
+        console.log(subArray2);
+
+        const merged = animals.concat("eagle", "owl");
+        console.log(merged);
+</script>

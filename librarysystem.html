@@ -1,0 +1,62 @@
+<script>
+    //Part 1 – Declaring Functions
+    function welcomeLibrary(){
+        console.log("Welcome to the Library!");
+    }
+    welcomeLibrary();
+
+    function booksInShelf(){
+        let fiction = 10;
+        let nonFiction = 7;
+        let result = fiction + nonFiction;
+        console.log(result);
+    }
+    booksInShelf();
+
+    //Part 2 – Function Parameters and Arguments
+    function borrowBook(title = "Untitled Book", days){
+        console.log(`Borrowed ${title} for ${days} days.`);
+    }
+    borrowBook("Project Loki", 14);
+    borrowBook("His Howling Voice", 21);
+    borrowBook("The Blue Eyed Alpha", 28);
+    borrowBook();
+    
+    //Part 3 – Returning Values
+    function lateFee(daysLate){
+        return daysLate * 2;
+
+    }
+    let fee = lateFee(5);
+    console.log("Late Fee: ", fee);
+
+    function isOverdue(daysBorrowed){
+        return isOverdue(daysBorrowed);
+    }
+    console.log("10 days overdue: ", isOverdue(10)); 
+    console.log("20 days overdue: ", isOverdue(20)); 
+
+
+
+    //Part 4 – Function Invocation
+    function multiplyPages(pagesPerDay, days){
+        return pagesPerDay * days;
+    }
+    function readingProgress(pagesPerDay, days){
+        const totalPages = multiplyPages(pagesPerDay, days);
+        const bonusPages = 15
+    }
+    const result = readingProgress(40, 8);
+    console.log(result);
+
+
+    let libraryName = "City Library";
+    function printLibrary(){
+        console.log(libraryName);
+        let localVariable = "History";
+    }
+    printLibrary();
+    console.log(localVariable);
+    
+
+</script>
